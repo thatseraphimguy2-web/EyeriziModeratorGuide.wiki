@@ -79,9 +79,6 @@ Polls are used when a decision has to be made, or if an opinion is being gathere
 * Duration - the length of time the poll is open for voting. Ranges from 60 seconds to 10 minutes.
 Once the poll has concluded, the winning response is displayed at the top of chat.
   
-<img width=50% height=50% src="https://github.com/user-attachments/assets/aa7725cf-7bc6-4095-afbd-b39d6de62c76" />
-
-  
 [Back to top](#top)
   
 ## Predictions
@@ -93,7 +90,5 @@ Once the prediction has been set up, both chatters and moderators will be able t
 For example: if you wagered 10% of the total channel points *for that option*, you will receive 10% of the *total channel points* wagered.
   
 **It is important to note that moderators who take part in the prediction are barred from confirming the outcome.** This prevents mods from abusing the system. Make sure at least one mod (normally the person who set it up) does not take part in the prediction so that they can close it.
-
-<img width=50% height=50% src="https://github.com/user-attachments/assets/1df2c2a1-07ee-4d83-bd2b-06077a2aceaa" />
   
 [Back to top](#top)
