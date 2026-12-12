@@ -48,7 +48,7 @@ There are three primary chat bots that are used in Izi's channel:
 Full command list [here](https://docs.sery.bot/commands/all-commands-az/) - note that not all of these commands are active.
 Sery is more of a fellow moderator than a chat bot, but has still accumulated a fair share of chat commands from its' development over the years. The ones most used in Avira's chat are `!dadjoke` or the various animal fact commands. These are available to all chatters.
 
-### StreamElements
+### Nightbot
 Command list [here](https://nightbot.tv/commands/custom).
 Nightbot is the bot we (as moderators) have the most control over. Kitt and Seraphim have manager access, and can add custom JavaScript commands without needing to type in-chat. It is mostly being used just for that purpose, and controls the naughty and nice list commands.
 
